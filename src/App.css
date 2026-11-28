@@ -1,0 +1,115 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 5%;
+  background: #142b22;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #c9a66b;
+  font-size: 24px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  color: #c9a66b;
+}
+
+.nav-book-btn {
+  background: #c9a66b;
+  color: #142b22;
+  border-radius: 25px;
+  padding: 12px 20px;
+  white-space: nowrap;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+h1 {
+  background: #202c3b;
+  color: white;
+  padding: 25px;
+}
+
+h2 {
+  margin-top: 50px;
+  color: #202c3b;
+}
+
+p {
+  margin: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/* Premium hover effects */
+button {
+  background: #c9a66b;
+  color: #142b22;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #142b22;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.food-card {
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px #00000015;
+  transition: 0.3s;
+}
+
+.food-card:hover {
+  transform: translateY(-8px);
+}
+
+section {
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
